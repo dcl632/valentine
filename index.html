@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Beloved</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/fd556a30c5.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Intro Screen -->
+    <div id="intro" class="visible">
+        <div class="intro-content">
+            <div class="gift-box">🎁</div>
+            <div class="instruction">Hold to Open</div>
+        </div>
+    </div>
+
+    <!-- Main Experience -->
+    <div id="main" class="hidden">
+        <canvas id="heart-canvas"></canvas>
+        <div id="heart-text" class="center-text">Chao ❤️ Chao's GF</div>
+        <div class="music-control" id="play-music">
+            <i class="fas fa-volume-up"></i>
+        </div>
+    </div>
+
+    <!-- Audio Element (Hidden) -->
+    <audio id="bg-music" loop>
+        <!-- Placeholder - Replace with actual URL or file -->
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
